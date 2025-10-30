@@ -1,0 +1,3 @@
+"""
+WordsGame backend application package.
+"""
